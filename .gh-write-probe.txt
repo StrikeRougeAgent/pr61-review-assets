@@ -1,0 +1,3 @@
+gh write capability probe
+host=KUJISERVE
+when=2026-12-02T07:53:58Z
